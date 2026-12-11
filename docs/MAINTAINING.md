@@ -27,8 +27,10 @@ These commands inspect or download the package; they do not prove an installed
 app works. CI also verifies the downloaded app's signature, stapled notarization
 ticket and Gatekeeper assessment without installing or launching it.
 
-Homebrew's `auto_updates true` describes SpaceBar's manual in-app download and
-installation feature. It does not enable background update checks in SpaceBar.
+Homebrew's `auto_updates true` describes SpaceBar's in-app update feature.
+Starting with SpaceBar 2.5.0, the public app checks for updates automatically
+by default, with an opt-out in General. Downloads and installation still wait
+for the user's action. The cask does not change these app preferences.
 To explicitly upgrade using Homebrew, use `brew upgrade --greedy --cask` with the
 fully qualified cask name.
 
