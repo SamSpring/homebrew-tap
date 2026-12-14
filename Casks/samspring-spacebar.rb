@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "samspring-spacebar" do
-  version "2.5.0"
-  sha256 "172c7f1469ec03972b32107a8ea0c1285f670ddb494692ec08895039d58c5730"
+  version "2.5.1"
+  sha256 "22c83e10404b92c70b3867782258642ad2b0bfe8b9b31105176f8d84a624f3a3"
 
   url "https://github.com/SamSpring/SpaceBar-Public/releases/download/v#{version}/SpaceBar-#{version}-arm64.zip"
   name "SpaceBar"
